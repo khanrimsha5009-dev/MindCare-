@@ -1,0 +1,6 @@
+{
+  "name": "MindCare AI",
+  "description": "Empathetic mental wellness chatbot with emotion detection, MHGuidebook RAG retrieval, English/Hindi/Hinglish support, mood tracking, breathing & sleep guidance, prevalence analytics, and Tele-MANAS (14416) crisis referral.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
